@@ -1,4 +1,4 @@
-﻿# Wordle Clone (C# WinForms)
+﻿# Wordle Clone (C# WinForms Early Learning Project)
 
 This is a Wordle-style desktop game built using **C# and Windows Forms**.  
 I created this project while learning desktop application development and basic programming concepts before starting college.
